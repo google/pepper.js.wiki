@@ -76,8 +76,6 @@ building them from source are the best options.
     cd examples
     make TOOLCHAIN=emscripten CONFIG=Debug
     make TOOLCHAIN=emscripten CONFIG=Release
-    make TOOLCHAIN=newlib CONFIG=Debug
-    make TOOLCHAIN=newlib CONFIG=Release
     make TOOLCHAIN=pnacl CONFIG=Debug
     make TOOLCHAIN=pnacl CONFIG=Release
 

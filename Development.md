@@ -4,6 +4,8 @@ platforms. To do this, an application must be written to use the Pepper
 Plugin API, must *not* use threads, and must *not* rely on memory
 mapping or any sort of memory page protection.
 
+### Use the Pepper Plugin API
+
 To be compatible with PNaCl, it is necessary to use the
 [Pepper](https://developers.google.com/native-client/pepperc/) Plugin
 API to interact with the browser. In the general case, Emscripten lets a
@@ -12,6 +14,8 @@ from native code. pepper.js provides a set of JavaScript functions that
 implement Pepper and invoking any other JavaScript functions would break
 cross-toolchain compatibility.
 
+### Use JavaScript's Concurrency Model
+
 To be compatible with Emscripten, it is necessary to structure the
 program so that it does not create additional threads and does not block
 the main thread. In other words, the program must be written as if it
@@ -19,6 +23,8 @@ were an event-driven JavaScript program. The Pepper Plugin API imposes
 the same non-blocking requirement on its main thread of execution, so
 this constraint is equivalent to requiring that a Pepper plugin only
 runs on the main thread and does not create any additional threads.
+
+### Memory Behaves Differently
 
 Emscripten also exposes a simplified version of the traditional native
 memory model: memory is a linear array. This means that page protections
@@ -43,6 +49,8 @@ faults to implicitly assert a pointer is not null. This is a subtle
 portability issue for Emscripten and generally a [bad
 idea](http://codearcana.com/posts/2013/04/23/exploiting-a-go-binary.html),
 even when not targeting Emscripten.
+
+### Conditional Compilation
 
 Of course, all of these constraints can be worked around using the C
 preprocessor and conditional compilation. For example, threading can be

@@ -131,4 +131,6 @@ differently in different browsers. pepper.js attempts to normalize this,
 but in general, cross-platform inconsistencies should be expected in the
 input event interface.
 
+The "readyState" attribute on a pepper.js pseudo-embed element cannot be emulated in IE.  Reading "readyState" will always give "completed" for most DOM elements in IE, and this attribute cannot be overridden.
+
 Mobile browsers have not been extensively tested.

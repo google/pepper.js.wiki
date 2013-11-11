@@ -115,6 +115,9 @@ Firefox. The behavior of these interfaces varies somewhat between the
 two browsers, however. Safari supports fullscreen, but does not support
 mouse lock.
 
+`PPB_Fullscreen` is nominally supported by IE11, but you can only enter
+fullscreen mode while handling a `PP_INPUTEVENT_TYPE_MOUSEUP` event.
+
 The file interfaces are currently supported only by Chrome. (Creation
 and last access time are not supported, even on Chrome.) A polyfill for
 Firefox and IE is included in pepper.js, but it has a few known bugs -

@@ -26,7 +26,7 @@ Inside the pepper.js repo, run:
 This will clone Emscripten. Install Emscripten's dependencies on your
 system:
 
--   [nodejjs](http://nodejs.org/download/) 0.8 or above
+-   [nodejs](http://nodejs.org/download/) 0.8 or above
 -   [Python](http://www.python.org/download/) 2.7
 -   [Java](http://java.com/en/download/index.jsp)
 -   Optional: [Clang and LLVM](http://llvm.org/releases/download.html)

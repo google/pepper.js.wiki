@@ -13,7 +13,7 @@ example, to temporarily set the environment variable:
     set NACL_SDK_ROOT=c:\path\to\nacl_sdk\pepper_31  (Windows)
     export NACL_SDK_ROOT=/path/to/nacl_sdk/pepper_31  (Almost everything else)
 
-Install the [Emscripten SDK](https://github.com/kripken/emscripten/wiki/Emscripten-SDK).
+Install the [Emscripten SDK](http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html).
 
 Emscripten expects a `python2` binary to exist. If it does not exist on
 your system, such as on OSX, you can create a symlink.
